@@ -1,0 +1,545 @@
+:root {
+    --edusphere-bg: #f5f7fb;
+    --edusphere-sidebar-bg: #07152b;
+    --edusphere-primary: #2563eb;
+    --edusphere-primary-soft: #e0edff;
+    --edusphere-border: #e2e8f0;
+    --edusphere-text-main: #0f172a;
+    --edusphere-text-muted: #6b7280;
+    --edusphere-radius-lg: 20px;
+    --edusphere-radius-md: 14px;
+    --edusphere-shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.06);
+    --edusphere-transition: 180ms ease-out;
+    --edusphere-sidebar-width: 260px;
+    --edusphere-font: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text',
+      'Segoe UI', sans-serif;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: var(--edusphere-font);
+    background-color: var(--edusphere-bg);
+    color: var(--edusphere-text-main);
+  }
+  
+  /* SHELL */
+  
+  .edusphere-shell {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--edusphere-bg);
+  }
+  
+  /* SIDEBAR */
+  
+  .edusphere-sidebar {
+    width: var(--edusphere-sidebar-width);
+    background: linear-gradient(180deg, #020617 0%, #020617 45%, #020617 100%);
+    color: #e5e7eb;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .edusphere-sidebar__logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  
+  .edusphere-logo-mark {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: radial-gradient(circle at 30% 20%, #38bdf8, #4f46e5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f9fafb;
+    font-weight: 700;
+    font-size: 20px;
+  }
+  
+  .edusphere-logo-text {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .edusphere-logo-title {
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+  
+  .edusphere-logo-subtitle {
+    font-size: 11px;
+    opacity: 0.7;
+  }
+  
+  .edusphere-sidebar__nav {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+  }
+  
+  .edusphere-sidebar__group-title {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.55;
+    margin-bottom: 6px;
+  }
+
+  .edusphere-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .edusphere-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 карточки в ряд */
+    gap: 20px;
+  }
+  
+  .edusphere-sidebar__item {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 10px;
+    border-radius: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #cbd5f5;
+    text-decoration: none;
+    transition: background var(--edusphere-transition),
+      transform var(--edusphere-transition);
+  }
+
+  .edusphere-mini-lesson {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    padding: 10px 12px;
+    margin-bottom: 8px;
+  
+    background: #f8fafc;
+    border-radius: 10px;
+  }
+  
+  .edusphere-sidebar__item:hover {
+    background: rgba(255,255,255,0.06);
+    transform: translateY(-1px);
+    color: white;
+  }
+  
+  .edusphere-sidebar__item--active {
+    background: #1e40af;
+    color: white;
+  }
+  
+  .edusphere-sidebar__icon {
+    font-size: 16px;
+  }
+
+  .edusphere-card-clickable {
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .edusphere-card-clickable:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  }
+    
+  .edusphere-main {
+    flex: 1;
+    padding: 26px 51px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+    
+  .edusphere-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .edusphere-topbar__title {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 0.01em;
+  }
+  
+  .edusphere-topbar__subtitle {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: var(--edusphere-text-muted);
+  }
+  
+  .edusphere-topbar__right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .edusphere-icon-button {
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    border: none;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--edusphere-shadow-soft);
+    cursor: pointer;
+  }
+  
+  .edusphere-icon-button svg {
+    font-size: 18px;
+  }
+  
+  .edusphere-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f9fafb;
+    font-weight: 600;
+    font-size: 14px;
+  }
+    
+  .edusphere-stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  
+  .edusphere-stat-card {
+    background: #ffffff;
+    border-radius: var(--edusphere-radius-lg);
+    padding: 18px 20px;
+    box-shadow: var(--edusphere-shadow-soft);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .edusphere-stat-card__label {
+    font-size: 13px;
+    color: var(--edusphere-text-muted);
+  }
+  
+  .edusphere-stat-card__value {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .edusphere-stat-card__link {
+    margin-top: 4px;
+    align-self: flex-start;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: none;
+    background: var(--edusphere-primary-soft);
+    color: var(--edusphere-primary);
+    font-size: 12px;
+    cursor: pointer;
+  }
+    
+  .edusphere-bottom-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 20px;
+  }
+  
+  .edusphere-card {
+    background: #ffffff;
+    border-radius: var(--edusphere-radius-lg);
+    box-shadow: var(--edusphere-shadow-soft);
+    padding: 18px 18px 12px;
+    display: flex;
+    flex-direction: column;
+    min-height: 260px;
+    cursor: pointer;
+  }
+
+  .teacher-week-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  .teacher-day-column {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  
+  .teacher-day-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 10px;
+  }
+  
+  .teacher-lesson-card {
+    background: white;
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+  
+    border-left: 4px solid #3b82f6;
+  
+    transition: 0.2s;
+  }
+  
+  .teacher-lesson-card:hover {
+    transform: translateY(-2px);
+  }
+  
+  .teacher-lesson-time {
+    font-size: 14px;
+    font-weight: 700;
+    color: #3b82f6;
+    margin-bottom: 8px;
+  }
+  
+  .teacher-lesson-subject {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0f172a;
+  }
+  
+  .teacher-lesson-location {
+    margin-top: 10px;
+    color: #64748b;
+    font-size: 13px;
+  }
+
+  .edusphere-card h3 {
+    font-size: 14px;
+    color: #64748b;
+  }
+  
+  .edusphere-card p {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 10px;
+  }
+
+  .edusphere-content {
+    padding: 24px;
+  }
+  
+  .edusphere-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  
+  .edusphere-card__header h2 {
+    margin: 0;
+    font-size: 16px;
+  }
+  
+  .edusphere-card__sub {
+    font-size: 12px;
+    color: var(--edusphere-text-muted);
+  }
+  
+  .edusphere-card__header--between {
+    align-items: baseline;
+  }
+  
+  .edusphere-card__footer-button {
+    margin-top: 8px;
+    border: none;
+    background: transparent;
+    font-size: 13px;
+    color: var(--edusphere-primary);
+    cursor: pointer;
+    align-self: flex-end;
+  }
+  
+  .edusphere-link-button {
+    border: none;
+    background: transparent;
+    font-size: 13px;
+    color: var(--edusphere-primary);
+    cursor: pointer;
+  }
+    
+  .edusphere-tasks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .edusphere-task-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4px;
+    border-radius: 12px;
+    transition: background var(--edusphere-transition),
+      transform var(--edusphere-transition);
+  }
+  
+  .edusphere-task-row:hover {
+    background: #f3f4ff;
+    transform: translateY(-1px);
+  }
+  
+  .edusphere-task-row__left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .edusphere-task-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .edusphere-task-name {
+    font-size: 14px;
+  }
+  
+  .edusphere-task-subtitle {
+    font-size: 12px;
+    color: var(--edusphere-text-muted);
+  }
+  
+  .edusphere-task-row__right {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .edusphere-task-code {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    align-self: flex-end;
+  }
+  
+  .edusphere-task-date {
+    font-size: 12px;
+    color: var(--edusphere-text-muted);
+  }
+    
+  .edusphere-schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .edusphere-schedule-row {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 14px;
+    border: 1px solid var(--edusphere-border);
+    background: #f9fafb;
+  }
+  
+  .edusphere-schedule-row--highlighted {
+    background: #f97316;
+    border-color: #ea580c;
+    color: #fefce8;
+  }
+  
+  .edusphere-schedule-row--highlighted .edusphere-schedule-code {
+    background: rgba(250, 250, 250, 0.3);
+    color: #fefce8;
+  }
+  
+  .edusphere-schedule-row--highlighted .edusphere-schedule-tag {
+    background: rgba(15, 23, 42, 0.15);
+    color: #fefce8;
+  }
+  
+  .edusphere-schedule-time {
+    font-size: 13px;
+    margin-top: 3px;
+  }
+  
+  .edusphere-schedule-main {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .edusphere-schedule-title {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .edusphere-schedule-code {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #e0f2fe;
+    color: #0284c7;
+    align-self: flex-start;
+  }
+  
+  .edusphere-schedule-tag {
+    margin-top: 4px;
+    align-self: flex-start;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #e5e7eb;
+    color: #111827;
+  }
+    
+  @media (max-width: 1024px) {
+    .edusphere-sidebar {
+      display: none;
+    }
+  
+    .edusphere-main {
+      padding: 20px 16px 24px;
+    }
+  
+    .edusphere-stats-row {
+      grid-template-columns: 1fr;
+    }
+  
+    .edusphere-bottom-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  

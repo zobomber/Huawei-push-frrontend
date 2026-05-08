@@ -1,0 +1,81 @@
+/* ===== Layout ===== */
+.admin-layout {
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* ===== Sidebar ===== */
+  .admin-sidebar {
+    width: 250px;
+    background: #0f172a;
+    color: white;
+    padding: 20px;
+  }
+  
+  .admin-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .admin-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .admin-nav button {
+    background: #1e293b;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.2s;
+  }
+  
+  .admin-nav button:hover {
+    background: #334155;
+  }
+  
+  /* ===== Content ===== */
+  .admin-content {
+    flex: 1;
+    padding: 30px;
+    background: #f1f5f9;
+  }
+  
+  /* ===== Form ===== */
+  .admin-content h2 {
+    margin-bottom: 20px;
+  }
+  
+  .admin-content input {
+    display: block;
+    width: 320px;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .admin-content input:focus {
+    outline: none;
+    border-color: #3b82f6;
+  }
+  
+  .admin-content button {
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .admin-content button:hover {
+    background: #1d4ed8;
+  }

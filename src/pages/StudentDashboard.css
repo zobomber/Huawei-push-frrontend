@@ -1,0 +1,48 @@
+.student-week-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.student-day-column {
+  background: #f8f9fb;
+  border-radius: 12px;
+  padding: 10px;
+  min-height: 300px;
+}
+
+.student-day-header {
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.student-day-lessons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* маленькие карточки */
+.student-lesson-card.small {
+  padding: 8px;
+  font-size: 12px;
+  border-left: 3px solid #4f8cff;
+  background: white;
+  border-radius: 8px;
+}
+
+.student-lesson-time {
+  font-size: 11px;
+  color: gray;
+}
+
+.student-lesson-subject {
+  font-weight: 600;
+}
+
+.student-lesson-teacher {
+  font-size: 11px;
+  color: #666;
+}
